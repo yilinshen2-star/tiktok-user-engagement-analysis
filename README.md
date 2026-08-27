@@ -230,17 +230,12 @@ Future work could extend the analysis by:
 
 These extensions would help distinguish characteristics associated with popularity from characteristics observed specifically among already-popular videos.
 
-                    TikTok Performance
-                          │
-             ┌────────────┴────────────┐
-             ↓                         ↓
-           Reach                   Engagement
-             │                         │
-      ┌──────┴──────┐          ┌──────┴─────────┐
-   Followers    Verification   Creator Size   Content
-                                               │
-                                  ┌────────────┼─────────┐
-                               Duration     Caption    Hashtags
-
-
-                               
+                                        │── Followers
+                       │── Reach   ──── │
+                       │                │── Verification
+TikTok Performance ────
+                       │
+                       │                    │── Creator Size
+                       │──Engagement   ──── │                    │── Duration
+                                            │── Content      ────│── Caption
+                                                                 │── Hashtags
